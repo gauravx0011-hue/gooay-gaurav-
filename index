@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <title>Go Pay (Gaurav) – Earn ₹1,000–₹5,000 Per Day</title>
+    <meta name="description" content="Join Go Pay (Gaurav) Telegram community and earn daily income. Get payment updates, offers, and exclusive tasks. Trusted by 50,000+ Indian members." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <style>
+        /* ===== RESET & BASE ===== */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --primary: #1a56db;
+            --primary-dark: #0f3b8c;
+            --primary-light: #3b82f6;
+            --green: #10b981;
+            --green-light: #34d399;
+            --saffron: #f59e0b;
+            --saffron-light: #fbbf24;
+            --white: #ffffff;
+            --off-white: #f8fafc;
+            --gray-50: #f9fafb;
+            --gray-100: #f1f5f9;
+            --gray-200: #e2e8f0;
+            --gray-300: #cbd5e1;
+            --gray-400: #94a3b8;
+            --gray-500: #64748b;
+            --gray-600: #475569;
+            --gray-700: #334155;
+            --gray-800: #1e293b;
+            --gray-900: #0f172a;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.12);
+            --shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.15);
+            --radius: 16px;
+            --radius-sm: 10px;
+            --radius-full: 50px;
+            --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+            --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        body {
+            font-family: var(--font);
+            background: var(--off-white);
+            color: var(--gray-800);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== FLOATING BACKGROUND SHAPES ===== */
+        .floating-shapes {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .floating-shapes .shape {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.04;
+            animation: floatShape 20s infinite ease-in-out;
+        }
+        .floating-shapes .shape:nth-child(1) {
+            width: 400px;
+            height: 400px;
+            background: var(--primary);
+            top: -100px;
+            right: -100px;
+            animation-delay: 0s;
+        }
+        .floating-shapes .shape:nth-child(2) {
+            width: 300px;
+            height: 300px;
+            background: var(--green);
+            bottom: -50px;
+            left: -50px;
+            animation-delay: -5s;
+        }
+        .floating-shapes .shape:nth-child(3) {
+            width: 200px;
+            height: 200px;
+            background: var(--saffron);
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation-delay: -10s;
+        }
+        @keyframes floatShape {
+            0%,
+            100% {
+                transform: translate(0, 0) scale(1);
+            }
+            25% {
+                transform: translate(30px, -40px) scale(1.05);
+            }
+            50% {
+                transform: translate(-20px, 30px) scale(0.95);
+            }
+            75% {
+                transform: translate(40px, 20px) scale(1.02);
+            }
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            position: relative;
+            z-index: 10;
+            padding: 16px 0;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: var(--shadow-sm);
+        }
+        .header .container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .header-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .header-logo img {
+            height: 52px;
+            width: auto;
+            object-fit: contain;
+            border-radius: 12px;
+        }
+        .header-logo .logo-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.5px;
+        }
+        .header-logo .logo-text span {
+            color: var(--green);
+            -webkit-text-fill-color: var(--green);
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            position: relative;
+            z-index: 2;
+            padding: 40px 0 50px;
+            text-align: center;
+        }
+        .hero .container {
+            max-width: 820px;
+        }
+        .hero-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.15), rgba(16, 185, 129, 0.05));
+            color: var(--green);
+            font-weight: 600;
+            font-size: 0.8rem;
+            padding: 6px 18px;
+            border-radius: var(--radius-full);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            margin-bottom: 20px;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+        }
+        .hero h1 {
+            font-size: clamp(2rem, 6vw, 3.6rem);
+            font-weight: 800;
+            line-height: 1.15;
+            letter-spacing: -0.03em;
+            color: var(--gray-900);
+            margin-bottom: 18px;
+        }
+        .hero h1 .highlight {
+            background: linear-gradient(135deg, var(--primary), var(--green));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero p {
+            font-size: clamp(1rem, 1.4vw, 1.2rem);
+            color: var(--gray-600);
+            max-width: 680px;
+            margin: 0 auto 28px;
+            line-height: 1.7;
+        }
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            margin-top: 8px;
+        }
+
+        /* ===== BUTTONS ===== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 34px;
+            border-radius: var(--radius-full);
+            font-weight: 700;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: var(--font);
+            text-align: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: var(--white);
+            box-shadow: 0 4px 20px rgba(26, 86, 219, 0.35);
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 8px 35px rgba(26, 86, 219, 0.45);
+        }
+        .btn-primary:active {
+            transform: scale(0.97);
+        }
+        .btn-green {
+            background: linear-gradient(135deg, var(--green), #059669);
+            color: var(--white);
+            box-shadow: 0 4px 20px rgba(16, 185, 129, 0.35);
+        }
+        .btn-green:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 8px 35px rgba(16, 185, 129, 0.45);
+        }
+        .btn-outline {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+        .btn-outline:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+        .btn .icon {
+            font-size: 1.1rem;
+        }
+        .btn-lg {
+            padding: 16px 42px;
+            font-size: 1.1rem;
+        }
+
+        /* ===== COUNTDOWN CARD ===== */
+        .countdown-card {
+            position: relative;
+            z-index: 2;
+            margin: 24px auto 0;
+            max-width: 580px;
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: var(--radius);
+            padding: 28px 30px 30px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            text-align: center;
+            transition: var(--transition);
+        }
+        .countdown-card:hover {
+            box-shadow: var(--shadow-xl);
+            transform: translateY(-2px);
+        }
+        .countdown-label {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--gray-500);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+        .countdown-timer {
+            font-size: clamp(2.8rem, 8vw, 4.8rem);
+            font-weight: 800;
+            color: var(--gray-900);
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            font-variant-numeric: tabular-nums;
+        }
+        .countdown-timer .seconds {
+            color: var(--primary);
+        }
+        .countdown-timer .unit {
+            font-size: 0.5em;
+            font-weight: 500;
+            color: var(--gray-400);
+            margin-left: 4px;
+        }
+        .progress-track {
+            margin-top: 16px;
+            width: 100%;
+            height: 6px;
+            background: var(--gray-200);
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+        }
+        .progress-fill {
+            height: 100%;
+            width: 100%;
+            background: linear-gradient(90deg, var(--primary), var(--green));
+            border-radius: 10px;
+            transition: width 0.3s linear;
+        }
+        .countdown-message {
+            margin-top: 12px;
+            font-size: 0.9rem;
+            color: var(--gray-500);
+        }
+        .countdown-message strong {
+            color: var(--gray-700);
+        }
+        .countdown-card .btn {
+            margin-top: 16px;
+            width: 100%;
+        }
+
+        /* ===== NOTIFICATION POPUP ===== */
+        .notification-container {
+            position: fixed;
+            bottom: 90px;
+            left: 20px;
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            pointer-events: none;
+            max-width: 360px;
+            width: calc(100% - 40px);
+        }
+        @media (min-width: 640px) {
+            .notification-container {
+                bottom: 100px;
+                left: 24px;
+                max-width: 380px;
+            }
+        }
+        .notification-item {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-radius: var(--radius-sm);
+            padding: 14px 18px;
+            box-shadow: var(--shadow-lg);
+            border-left: 4px solid var(--green);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transform: translateX(-120%);
+            opacity: 0;
+            transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.4s ease;
+            pointer-events: auto;
+            border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+        .notification-item.show {
+            transform: translateX(0);
+            opacity: 1;
+        }
+        .notification-item.hide {
+            transform: translateX(120%);
+            opacity: 0;
+        }
+        .notification-item .notif-icon {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--green), #059669);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+        }
+        .notification-item .notif-content {
+            flex: 1;
+            font-size: 0.85rem;
+            line-height: 1.4;
+        }
+        .notification-item .notif-content .name {
+            font-weight: 700;
+            color: var(--gray-800);
+        }
+        .notification-item .notif-content .earning {
+            font-weight: 700;
+            color: var(--green);
+        }
+        .notification-item .notif-content .location {
+            color: var(--gray-500);
+            font-size: 0.8rem;
+        }
+        .notification-item .notif-time {
+            font-size: 0.65rem;
+            color: var(--gray-400);
+            flex-shrink: 0;
+        }
+
+        /* ===== APP PREVIEW ===== */
+        .app-preview {
+            position: relative;
+            z-index: 2;
+            padding: 60px 0 40px;
+        }
+        .app-preview .section-title {
+            text-align: center;
+            font-size: clamp(1.6rem, 3vw, 2.4rem);
+            font-weight: 800;
+            color: var(--gray-900);
+            margin-bottom: 10px;
+            letter-spacing: -0.02em;
+        }
+        .app-preview .section-sub {
+            text-align: center;
+            color: var(--gray-500);
+            font-size: 1rem;
+            margin-bottom: 36px;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+        @media (min-width: 640px) {
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 24px;
+            }
+        }
+        .gallery-item {
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            background: var(--white);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            position: relative;
+            aspect-ratio: 9 / 16;
+        }
+        .gallery-item:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: var(--shadow-xl);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        .gallery-item:hover img {
+            transform: scale(1.04);
+        }
+        .gallery-item .gallery-label {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 10px 12px;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+            color: var(--white);
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-align: center;
+            letter-spacing: 0.3px;
+        }
+
+        /* ===== STATISTICS ===== */
+        .stats {
+            position: relative;
+            z-index: 2;
+            padding: 40px 0 50px;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        @media (min-width: 640px) {
+            .stats-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 24px;
+            }
+        }
+        .stat-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: var(--radius);
+            padding: 24px 16px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+        .stat-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+        .stat-number {
+            font-size: clamp(1.4rem, 3vw, 2.4rem);
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1.2;
+        }
+        .stat-number .suffix {
+            font-size: 0.7em;
+            color: var(--gray-500);
+            font-weight: 600;
+        }
+        .stat-label {
+            font-size: 0.85rem;
+            color: var(--gray-600);
+            font-weight: 500;
+            margin-top: 4px;
+        }
+
+        /* ===== BENEFITS ===== */
+        .benefits {
+            position: relative;
+            z-index: 2;
+            padding: 50px 0 40px;
+        }
+        .benefits .section-title {
+            text-align: center;
+            font-size: clamp(1.6rem, 3vw, 2.2rem);
+            font-weight: 800;
+            color: var(--gray-900);
+            margin-bottom: 36px;
+            letter-spacing: -0.02em;
+        }
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+        @media (min-width: 640px) {
+            .benefits-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 24px;
+            }
+        }
+        @media (min-width: 1024px) {
+            .benefits-grid {
+                grid-template-columns: repeat(6, 1fr);
+            }
+        }
+        .benefit-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border-radius: var(--radius);
+            padding: 22px 14px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+        }
+        .benefit-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--primary-light);
+        }
+        .benefit-card .ben-icon {
+            font-size: 1.8rem;
+            margin-bottom: 8px;
+            display: block;
+            color: var(--primary);
+        }
+        .benefit-card .ben-label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--gray-700);
+        }
+
+        /* ===== TESTIMONIALS ===== */
+        .testimonials {
+            position: relative;
+            z-index: 2;
+            padding: 50px 0 40px;
+        }
+        .testimonials .section-title {
+            text-align: center;
+            font-size: clamp(1.6rem, 3vw, 2.2rem);
+            font-weight: 800;
+            color: var(--gray-900);
+            margin-bottom: 36px;
+            letter-spacing: -0.02em;
+        }
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+        @media (min-width: 640px) {
+            .testimonials-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (min-width: 1024px) {
+            .testimonials-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: var(--radius);
+            padding: 24px 22px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+        .testimonial-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+        .testimonial-card .stars {
+            color: var(--saffron);
+            font-size: 0.95rem;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+        .testimonial-card .quote {
+            font-size: 0.95rem;
+            color: var(--gray-700);
+            line-height: 1.6;
+            margin-bottom: 12px;
+            font-style: italic;
+        }
+        .testimonial-card .author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .testimonial-card .author .avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-light), var(--primary));
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+        .testimonial-card .author .info .name {
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--gray-800);
+        }
+        .testimonial-card .author .info .loc {
+            font-size: 0.75rem;
+            color: var(--gray-500);
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            position: relative;
+            z-index: 2;
+            padding: 30px 0 100px;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .footer p {
+            font-size: 0.8rem;
+            color: var(--gray-500);
+        }
+        .footer .note {
+            margin-top: 8px;
+            font-size: 0.75rem;
+            color: var(--gray-400);
+            background: rgba(255, 255, 255, 0.5);
+            display: inline-block;
+            padding: 6px 18px;
+            border-radius: var(--radius-full);
+            backdrop-filter: blur(4px);
+        }
+
+        /* ===== STICKY BOTTOM BUTTON (mobile) ===== */
+        .sticky-bottom {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 12px 16px 14px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-top: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 -4px 30px rgba(0, 0, 0, 0.08);
+            display: none;
+            /* hidden on desktop by default */;
+        }
+        .sticky-bottom .btn {
+            width: 100%;
+            justify-content: center;
+            padding: 14px 20px;
+            font-size: 1rem;
+        }
+        .sticky-bottom .btn .icon {
+            font-size: 1.1rem;
+        }
+
+        @media (max-width: 768px) {
+            .sticky-bottom {
+                display: block;
+            }
+            .notification-container {
+                bottom: 100px;
+            }
+        }
+        @media (min-width: 769px) {
+            .sticky-bottom {
+                display: none !important;
+            }
+        }
+
+        /* ===== RESPONSIVE TWEAKS ===== */
+        @media (max-width: 480px) {
+            .header-logo img {
+                height: 40px;
+            }
+            .header-logo .logo-text {
+                font-size: 1.2rem;
+            }
+            .countdown-card {
+                padding: 20px 18px 22px;
+                margin-left: 4px;
+                margin-right: 4px;
+            }
+            .countdown-timer {
+                font-size: 2.6rem;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .btn {
+                padding: 12px 24px;
+                font-size: 0.9rem;
+            }
+            .btn-lg {
+                padding: 14px 28px;
+                font-size: 1rem;
+            }
+            .hero-actions {
+                flex-direction: column;
+                width: 100%;
+            }
+            .hero-actions .btn {
+                width: 100%;
+                justify-content: center;
+            }
+            .stat-card {
+                padding: 16px 10px;
+            }
+            .benefit-card {
+                padding: 16px 10px;
+            }
+            .benefit-card .ben-icon {
+                font-size: 1.4rem;
+            }
+            .gallery-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 10px;
+            }
+            .gallery-item {
+                aspect-ratio: 9 / 16;
+            }
+            .gallery-item .gallery-label {
+                font-size: 0.6rem;
+                padding: 6px 8px;
+            }
+            .notification-container {
+                max-width: 300px;
+                left: 12px;
+                bottom: 90px;
+            }
+            .notification-item {
+                padding: 10px 14px;
+                font-size: 0.75rem;
+            }
+            .notification-item .notif-icon {
+                width: 26px;
+                height: 26px;
+                font-size: 0.65rem;
+            }
+        }
+        @media (max-width: 380px) {
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .countdown-timer {
+                font-size: 2.2rem;
+            }
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 12px;
+            }
+            .benefits-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 10px;
+            }
+        }
+
+        /* ===== UTILITY ===== */
+        .text-gradient {
+            background: linear-gradient(135deg, var(--primary), var(--green));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .fade-in {
+            animation: fadeIn 0.7s ease forwards;
+            opacity: 0;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .delay-1 {
+            animation-delay: 0.1s;
+        }
+        .delay-2 {
+            animation-delay: 0.2s;
+        }
+        .delay-3 {
+            animation-delay: 0.3s;
+        }
+        .delay-4 {
+            animation-delay: 0.4s;
+        }
+        .delay-5 {
+            animation-delay: 0.5s;
+        }
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== FLOATING SHAPES ===== -->
+    <div class="floating-shapes" aria-hidden="true">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header-logo">
+                <img
+                src="https://i.ibb.co/FbcMvcQY/logo.png"
+                alt="Go Pay (Gaurav) Logo"
+                width="52"
+                height="52"
+                loading="lazy"
+                onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2252%22 height=%2252%22 viewBox=%220 0 52 52%22%3E%3Crect width=%2252%22 height=%2252%22 rx=%2212%22 fill=%22%231a56db%22/%3E%3Ctext x=%2226%22 y=%2232%22 text-anchor=%22middle%22 font-size=%2220%22 font-weight=%22700%22 fill=%22white%22 font-family=%22Inter,sans-serif%22%3EGP%3C/text%3E%3C/svg%3E'"
+                />
+                <span class="logo-text">Go Pay <span>(Gaurav)</span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+        <div class="container">
+            <div class="hero-badge">
+                <i class="fas fa-bolt" style="margin-right:6px;"></i> Trusted by 50,000+ Indians
+            </div>
+            <h1 id="hero-title">
+                💸 Join Our Telegram Channel &amp; Earn <br class="hide-on-mobile" />
+                <span class="highlight">₹1,000–₹5,000 Per Day</span>
+            </h1>
+            <p>
+                Get daily earning opportunities, payment updates, offers, and exclusive tasks.
+                Join thousands of Indian members already earning through our Telegram community.
+            </p>
+            <div class="hero-actions">
+                <a href="https://t.me/+1XTqLvfCzukyZTll" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+                    <i class="fab fa-telegram-plane icon"></i> Join Now
+                </a>
+                <a href="#app-preview" class="btn btn-outline">
+                    <i class="fas fa-eye icon"></i> See App
+                </a>
+            </div>
+
+            <!-- ===== COUNTDOWN CARD ===== -->
+            <div class="countdown-card fade-in delay-1" id="countdownCard">
+                <div class="countdown-label">
+                    <i class="fas fa-clock" style="margin-right:6px;"></i> Redirecting to Telegram
+                </div>
+                <div class="countdown-timer" id="countdownDisplay">
+                    <span class="seconds" id="countdownNumber">10</span>
+                    <span class="unit">s</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" id="progressTrack">
+                    <div class="progress-fill" id="progressFill" style="width:100%;"></div>
+                </div>
+                <div class="countdown-message" id="countdownMessage">
+                    <strong>Redirecting to Telegram in <span id="msgSeconds">10</span> seconds...</strong>
+                </div>
+                <a href="https://t.me/+1XTqLvfCzukyZTll" target="_blank" rel="noopener noreferrer" class="btn btn-green">
+                    <i class="fab fa-telegram-plane icon"></i> Join Now — Skip Wait
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== APP PREVIEW ===== -->
+    <section class="app-preview" id="app-preview" aria-labelledby="app-title">
+        <div class="container">
+            <h2 class="section-title" id="app-title">📱 App Preview</h2>
+            <p class="section-sub">Explore the Go Pay app experience — seamless, fast, and built for Indian users.</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img
+                    src="https://i.ibb.co/twfRQZzt/sell.jpg"
+                    alt="Go Pay Sell Page"
+                    loading="lazy"
+                    onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg, #e0e7ff, #c7d2fe)';this.parentElement.innerHTML+='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:0.8rem;color:#1a56db;font-weight:600;\'>Sell</div>'"
+                    />
+                    <div class="gallery-label">Sell</div>
+                </div>
+                <div class="gallery-item">
+                    <img
+                    src="https://i.ibb.co/Z6MpMmC4/buy.jpg"
+                    alt="Go Pay Buy Page"
+                    loading="lazy"
+                    onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg, #d1fae5, #a7f3d0)';this.parentElement.innerHTML+='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:0.8rem;color:#065f46;font-weight:600;\'>Buy</div>'"
+                    />
+                    <div class="gallery-label">Buy</div>
+                </div>
+                <div class="gallery-item">
+                    <img
+                    src="https://i.ibb.co/0yS2b8W0/upi.jpg"
+                    alt="Go Pay UPI Page"
+                    loading="lazy"
+                    onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg, #fef3c7, #fde68a)';this.parentElement.innerHTML+='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:0.8rem;color:#92400e;font-weight:600;\'>UPI</div>'"
+                    />
+                    <div class="gallery-label">UPI</div>
+                </div>
+                <div class="gallery-item">
+                    <img
+                    src="https://i.ibb.co/XxJynnRB/team.jpg"
+                    alt="Go Pay Team Page"
+                    loading="lazy"
+                    onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg, #e0e7ff, #bfdbfe)';this.parentElement.innerHTML+='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:0.8rem;color:#1e3a8a;font-weight:600;\'>Team</div>'"
+                    />
+                    <div class="gallery-label">Team</div>
+                </div>
+                <div class="gallery-item">
+                    <img
+                    src="https://i.ibb.co/4RFTpbWY/profile.jpg"
+                    alt="Go Pay Profile Page"
+                    loading="lazy"
+                    onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg, #fce7f3, #fbcfe8)';this.parentElement.innerHTML+='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:0.8rem;color:#831843;font-weight:600;\'>Profile</div>'"
+                    />
+                    <div class="gallery-label">Profile</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STATISTICS ===== -->
+    <section class="stats" aria-labelledby="stats-title">
+        <div class="container">
+            <h2 id="stats-title" class="sr-only">Community Statistics</h2>
+            <div class="stats-grid">
+                <div class="stat-card fade-in delay-1">
+                    <div class="stat-number" data-target="50000" data-suffix="+">0<span class="suffix">+</span></div>
+                    <div class="stat-label">Members</div>
+                </div>
+                <div class="stat-card fade-in delay-2">
+                    <div class="stat-number" data-target="200" data-prefix="₹" data-suffix=" Crore+">₹0<span class="suffix"> Crore+</span></div>
+                    <div class="stat-label">Paid</div>
+                </div>
+                <div class="stat-card fade-in delay-3">
+                    <div class="stat-number" data-target="15000" data-suffix="+">0<span class="suffix">+</span></div>
+                    <div class="stat-label">Daily Active Users</div>
+                </div>
+                <div class="stat-card fade-in delay-4">
+                    <div class="stat-number" data-target="99" data-suffix="%">0<span class="suffix">%</span></div>
+                    <div class="stat-label">Satisfaction Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BENEFITS ===== -->
+    <section class="benefits" aria-labelledby="benefits-title">
+        <div class="container">
+            <h2 class="section-title" id="benefits-title">✨ Why Join Go Pay?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card fade-in delay-1">
+                    <span class="ben-icon"><i class="fas fa-coins"></i></span>
+                    <span class="ben-label">Daily Earning Opportunities</span>
+                </div>
+                <div class="benefit-card fade-in delay-2">
+                    <span class="ben-icon"><i class="fas fa-bolt"></i></span>
+                    <span class="ben-label">Fast UPI Payments</span>
+                </div>
+                <div class="benefit-card fade-in delay-3">
+                    <span class="ben-icon"><i class="fas fa-users"></i></span>
+                    <span class="ben-label">Trusted Community</span>
+                </div>
+                <div class="benefit-card fade-in delay-4">
+                    <span class="ben-icon"><i class="fas fa-gem"></i></span>
+                    <span class="ben-label">Free to Join</span>
+                </div>
+                <div class="benefit-card fade-in delay-5">
+                    <span class="ben-icon"><i class="fas fa-bell"></i></span>
+                    <span class="ben-label">Instant Updates</span>
+                </div>
+                <div class="benefit-card fade-in delay-1">
+                    <span class="ben-icon"><i class="fas fa-hand-holding-heart"></i></span>
+                    <span class="ben-label">Beginner Friendly</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials" aria-labelledby="testimonials-title">
+        <div class="container">
+            <h2 class="section-title" id="testimonials-title">⭐ What Our Members Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-in delay-1">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <div class="quote">“I never thought earning daily could be this easy. Go Pay has changed my life completely!”</div>
+                    <div class="author">
+                        <div class="avatar">AK</div>
+                        <div class="info"><div class="name">Amit Kumar</div><div class="loc">Delhi</div></div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in delay-2">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <div class="quote">“Fast UPI payments and a supportive community. I've earned over ₹4,000 in my first week!”</div>
+                    <div class="author">
+                        <div class="avatar">PS</div>
+                        <div class="info"><div class="name">Priya Sharma</div><div class="loc">Mumbai</div></div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in delay-3">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <div class="quote">“The best Telegram community for earning. Regular tasks and instant payouts. Highly recommended!”</div>
+                    <div class="author">
+                        <div class="avatar">RV</div>
+                        <div class="info"><div class="name">Rohit Verma</div><div class="loc">Jaipur</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p>© 2026 <strong>Go Pay (Gaurav)</strong> — Empowering Indians to earn daily.</p>
+            <div class="note">
+                <i class="fas fa-clock" style="margin-right:6px;"></i>
+                You will be redirected automatically in 10 seconds if no action is taken.
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== STICKY BOTTOM BUTTON (mobile) ===== -->
+    <div class="sticky-bottom" id="stickyBottom">
+        <a href="https://t.me/+1XTqLvfCzukyZTll" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <i class="fab fa-telegram-plane icon"></i> 🚀 Join Telegram Now
+        </a>
+    </div>
+
+    <!-- ===== NOTIFICATION CONTAINER ===== -->
+    <div class="notification-container" id="notificationContainer" role="status" aria-live="polite"></div>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        (function() {
+            'use strict';
+
+            // ===== CONFIG =====
+            const TELEGRAM_LINK = 'https://t.me/+1XTqLvfCzukyZTll';
+            const COUNTDOWN_SECONDS = 10;
+            const NOTIFICATION_INTERVAL = 3000; // ms between new notifications
+
+            // ===== NOTIFICATIONS DATA =====
+            const notifications = [
+                { name: 'Aman', location: 'Delhi', amount: 2000 },
+                { name: 'Rahul', location: 'Mumbai', amount: 3500 },
+                { name: 'Priya', location: 'Lucknow', amount: 1800 },
+                { name: 'Rohit', location: 'Jaipur', amount: 4000 },
+                { name: 'Neha', location: 'Pune', amount: 2700 },
+                { name: 'Vivek', location: 'Patna', amount: 3200 },
+                { name: 'Ankit', location: 'Kanpur', amount: 2500 },
+                { name: 'Saurabh', location: 'Bhopal', amount: 4500 },
+                { name: 'Pooja', location: 'Indore', amount: 2100 },
+                { name: 'Karan', location: 'Surat', amount: 3800 },
+                { name: 'Meera', location: 'Chennai', amount: 2900 },
+                { name: 'Arjun', location: 'Hyderabad', amount: 3600 },
+                { name: 'Sneha', location: 'Kolkata', amount: 2200 },
+                { name: 'Vikram', location: 'Ahmedabad', amount: 4100 },
+                { name: 'Kavya', location: 'Bengaluru', amount: 3100 },
+            ];
+
+            // ===== DOM REFS =====
+            const countdownNumber = document.getElementById('countdownNumber');
+            const msgSeconds = document.getElementById('msgSeconds');
+            const progressFill = document.getElementById('progressFill');
+            const progressTrack = document.getElementById('progressTrack');
+            const countdownMessage = document.getElementById('countdownMessage');
+            const notifContainer = document.getElementById('notificationContainer');
+
+            // ===== COUNTDOWN LOGIC =====
+            let remaining = COUNTDOWN_SECONDS;
+            let countdownInterval = null;
+            let redirectTimeout = null;
+            let isRedirected = false;
+
+            function updateCountdown() {
+                if (isRedirected) return;
+                const percent = (remaining / COUNTDOWN_SECONDS) * 100;
+                countdownNumber.textContent = remaining;
+                msgSeconds.textContent = remaining;
+                progressFill.style.width = percent + '%';
+                progressTrack.setAttribute('aria-valuenow', percent);
+
+                if (remaining <= 0) {
+                    clearInterval(countdownInterval);
+                    if (!isRedirected) {
+                        isRedirected = true;
+                        countdownMessage.innerHTML = '<strong>⏳ Redirecting to Telegram now...</strong>';
+                        window.location.href = TELEGRAM_LINK;
+                    }
+                }
+            }
+
+            function startCountdown() {
+                remaining = COUNTDOWN_SECONDS;
+                updateCountdown();
+                countdownInterval = setInterval(function() {
+                    remaining -= 1;
+                    if (remaining < 0) remaining = 0;
+                    updateCountdown();
+                    if (remaining <= 0) {
+                        clearInterval(countdownInterval);
+                    }
+                }, 1000);
+
+                // Safety redirect if something goes wrong
+                redirectTimeout = setTimeout(function() {
+                    if (!isRedirected) {
+                        isRedirected = true;
+                        window.location.href = TELEGRAM_LINK;
+                    }
+                }, (COUNTDOWN_SECONDS + 2) * 1000);
+            }
+
+            // ===== NOTIFICATION SYSTEM =====
+            let notifIndex = 0;
+            let notifInterval = null;
+            let activeNotifications = [];
+
+            function createNotification(data) {
+                const el = document.createElement('div');
+                el.className = 'notification-item';
+                const formatted = new Intl.NumberFormat('en-IN', {
+                    style: 'currency',
+                    currency: 'INR',
+                    maximumFractionDigits: 0,
+                }).format(data.amount);
+                el.innerHTML = `
+              <div class="notif-icon"><i class="fas fa-check"></i></div>
+              <div class="notif-content">
+                <span class="name">${data.name}</span> from <span class="location">${data.location}</span>
+                <br />earned <span class="earning">${formatted}</span>
+              </div>
+              <div class="notif-time">now</div>
+            `;
+                return el;
+            }
+
+            function showNextNotification() {
+                // Remove old notifications (keep max 3 visible)
+                while (activeNotifications.length > 2) {
+                    const old = activeNotifications.shift();
+                    if (old && old.parentNode) {
+                        old.classList.remove('show');
+                        old.classList.add('hide');
+                        setTimeout(() => {
+                            if (old.parentNode) old.remove();
+                        }, 500);
+                    }
+                }
+
+                const data = notifications[notifIndex % notifications.length];
+                notifIndex++;
+                const el = createNotification(data);
+                notifContainer.appendChild(el);
+
+                // Trigger show
+                requestAnimationFrame(() => {
+                    el.classList.add('show');
+                });
+
+                activeNotifications.push(el);
+
+                // Auto-hide after 4.5s
+                setTimeout(() => {
+                    if (el.parentNode) {
+                        el.classList.remove('show');
+                        el.classList.add('hide');
+                        setTimeout(() => {
+                            if (el.parentNode) el.remove();
+                            const idx = activeNotifications.indexOf(el);
+                            if (idx > -1) activeNotifications.splice(idx, 1);
+                        }, 500);
+                    }
+                }, 4500);
+            }
+
+            function startNotifications() {
+                // Show first notification immediately
+                showNextNotification();
+                notifInterval = setInterval(showNextNotification, NOTIFICATION_INTERVAL);
+            }
+
+            // ===== ANIMATED COUNTERS =====
+            function animateCounters() {
+                const counters = document.querySelectorAll('.stat-number[data-target]');
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const el = entry.target;
+                            const target = parseInt(el.getAttribute('data-target'), 10);
+                            const prefix = el.getAttribute('data-prefix') || '';
+                            const suffix = el.getAttribute('data-suffix') || '';
+                            const duration = 1800;
+                            const startTime = performance.now();
+
+                            function updateCounter(currentTime) {
+                                const elapsed = currentTime - startTime;
+                                const progress = Math.min(elapsed / duration, 1);
+                                // Ease out cubic
+                                const eased = 1 - Math.pow(1 - progress, 3);
+                                const current = Math.floor(eased * target);
+
+                                if (target >= 1000) {
+                                    // For large numbers like 50000, show with comma
+                                    el.innerHTML = prefix + current.toLocaleString('en-IN') + '<span class="suffix">' +
+                                        suffix + '</span>';
+                                } else if (target === 99) {
+                                    el.innerHTML = prefix + current + '<span class="suffix">' + suffix + '</span>';
+                                } else {
+                                    el.innerHTML = prefix + current + '<span class="suffix">' + suffix + '</span>';
+                                }
+
+                                if (progress < 1) {
+                                    requestAnimationFrame(updateCounter);
+                                } else {
+                                    // Final value
+                                    if (target >= 1000) {
+                                        el.innerHTML = prefix + target.toLocaleString('en-IN') +
+                                            '<span class="suffix">' + suffix + '</span>';
+                                    } else {
+                                        el.innerHTML = prefix + target + '<span class="suffix">' + suffix +
+                                        '</span>';
+                                    }
+                                }
+                            }
+                            requestAnimationFrame(updateCounter);
+                            observer.unobserve(el);
+                        }
+                    });
+                }, { threshold: 0.3 });
+                counters.forEach(c => observer.observe(c));
+            }
+
+            // ===== INIT =====
+            function init() {
+                startCountdown();
+                startNotifications();
+                animateCounters();
+
+                // Handle visibility change — pause/resume if needed (optional)
+                document.addEventListener('visibilitychange', function() {
+                    // We keep notifications running; no need to pause.
+                });
+
+                // Prefetch Telegram link on hover/click for faster redirect
+                const links = document.querySelectorAll('a[href="' + TELEGRAM_LINK + '"]');
+                links.forEach(link => {
+                    link.addEventListener('click', function(e) {
+                        // User initiated click — stop countdown to avoid race
+                        if (countdownInterval) {
+                            clearInterval(countdownInterval);
+                            countdownInterval = null;
+                        }
+                        if (redirectTimeout) {
+                            clearTimeout(redirectTimeout);
+                            redirectTimeout = null;
+                        }
+                        // Let the link work normally
+                    });
+                });
+
+                // "Join Now — Skip Wait" button should also stop countdown
+                const skipBtn = document.querySelector('.countdown-card .btn-green');
+                if (skipBtn) {
+                    skipBtn.addEventListener('click', function(e) {
+                        if (countdownInterval) {
+                            clearInterval(countdownInterval);
+                            countdownInterval = null;
+                        }
+                        if (redirectTimeout) {
+                            clearTimeout(redirectTimeout);
+                            redirectTimeout = null;
+                        }
+                        // Let the link work normally
+                    });
+                }
+
+                console.log('🚀 Go Pay (Gaurav) landing page loaded successfully.');
+            }
+
+            // Run on DOM ready
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', init);
+            } else {
+                init();
+            }
+
+            // Cleanup on page unload
+            window.addEventListener('beforeunload', function() {
+                if (countdownInterval) clearInterval(countdownInterval);
+                if (redirectTimeout) clearTimeout(redirectTimeout);
+                if (notifInterval) clearInterval(notifInterval);
+            });
+
+        })();
+    </script>
+
+</body>
+</html>
